@@ -1,0 +1,1 @@
+MCP PARA BASE DE DATOS: npx -y @modelcontextprotocol/server-sqlite --file ecommerce.db
